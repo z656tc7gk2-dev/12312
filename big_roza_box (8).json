@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BBB",
+    "BEB",
+    "BBB"
+  ],
+  "key": {
+    "B": {
+      "item": "minecraft:amethyst_block"
+    },
+    "E": {
+      "item": "kristally:roza_box"
+    }
+  },
+  "result": {
+    "id": "kristally:big_roza_box",
+    "count": 1
+  }
+}

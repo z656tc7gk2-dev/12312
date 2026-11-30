@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "kristally",
+  "version": "${version}",
+  "name": "Кристальные друзья",
+  "description": "Летающие кристаллы с ИИ, голосом и памятью: Лучик, Лазур, Роза и злой Багрец, и их большие версии. Появляются из подарочных коробок. Нажми H, чтобы поговорить!",
+  "authors": ["Кристальные друзья"],
+  "license": "MIT",
+  "icon": "assets/kristally/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.kristally.KristallyMod"],
+    "client": ["com.kristally.client.KristallyClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
